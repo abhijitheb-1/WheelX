@@ -1,0 +1,30 @@
+body{
+    background-image: url("img/background.jpg");
+    background-position: center;
+}
+.bck{
+    background-color: rgb(0, 0, 0);
+}
+/* .imgh{
+   object-fit: cover;
+   width: 100%;
+   height: auto;
+   max-height: 650px;
+} */
+
+/* Responsive carousel heights */
+ /* @media (max-width: 768px) {
+   .imgh {
+      max-height: 400px;
+   }
+}
+
+@media (max-width: 576px) {
+   .imgh {
+      max-height: 300px;
+   }
+}  */
+.imgh{
+   object-fit: cover;
+   max-height:600px;
+}

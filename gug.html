@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Background</title>
+</head>
+<body>
+
+<div id="box" style="width:200px; height:200px; background-color:lightblue;">
+</div>
+
+<br>
+
+<button id="btn">Change Color</button>
+
+<script>
+    button = document.getElementById("btn");
+     div = document.getElementById("box");
+
+    button.addEventListener("click", function() {
+        div.style.backgroundColor = "red";
+    });
+</script>
+
+</body>
+</html>
